@@ -6,21 +6,18 @@ type NavLink = {
 
 const links: NavLink[] = [
   
-  {
-    href: '/',
-    label: 'Home',
-  },
+  
   {
     href: '/how-to-play',
     label: 'How to play',
   },
   {
-    href: '/enteries',
+    href: '/entries',
     label: 'Entries',
   },
   {
-    href: '/play-intro',
-    label: 'Play Now',
+    href: 'https://www.lg.com/africa/tvs/ai-tv',
+    label: 'LG AI TV',
   }
 ];
 

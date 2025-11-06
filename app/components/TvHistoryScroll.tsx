@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/carousel";
 import TvItem from "@/components/global/TvItem";
 import GoldStarTv from "@/public/tvs/tv1.png"
-import tvs from "@/utils/data/tv";
+import {tvs} from "@/utils/data/tv";
 
 
 const TvHistoryScroll = () => {

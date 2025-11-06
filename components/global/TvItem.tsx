@@ -4,9 +4,9 @@ import React from "react";
 
 const TvItem = ({ tvImg, year, tvType, tvDesc, tvBrand }: TvEra) => {
   return (
-    <div className="flex flex-col border rounded-lg">
+    <div className="flex flex-col bg-gray-800 rounded-lg">
       <div className="absolute w-[350px] h-[150px]">
-        <h1 className="text-3xl font-bold pt-[95px] 2xl:pt-[55px] p-4">{year}</h1>
+        <h1 className="text-3xl text-black font-bold pt-[95px] 2xl:pt-[55px] p-4">{year}</h1>
       </div>
       <img src={tvImg} className="rounded-t-lg" />
       <article className="flex flex-col gap-3 p-4 pb-4">

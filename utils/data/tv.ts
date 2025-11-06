@@ -8,9 +8,24 @@ export type TvEra = {
 };
 
 
+export type TvFormType = {
+  tvImage: string;  
+  tvYear: string;
+  tvStatus: boolean;
+  tvVideo: string,
+};
+
+
 export type TvModel = {
     tvModelName: string;
 };
+
+
+export type TvYearType = {
+    modelYear: string;
+}
+
+
 
 
 const eightys: TvModel[] = [
@@ -58,7 +73,7 @@ const twoThousandTens: TvModel[] = [
 
 
 
-const tvs: TvEra[] = [
+export const tvs: TvEra[] = [
   
   {
     tvImg: '/tvs/tv01.jpg',
@@ -94,4 +109,25 @@ const tvs: TvEra[] = [
   
 ];
 
-export default tvs;
+
+
+export const years: TvYearType[] = [
+
+    {
+        modelYear: '1980s'
+    },
+    {
+        modelYear: '1990s'
+    },
+    {
+        modelYear: '2000s'
+    },
+    {
+        modelYear: '2010s'
+    }
+
+];
+
+
+
+

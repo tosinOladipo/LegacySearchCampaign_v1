@@ -6,7 +6,7 @@ import { TvModel } from '@/utils/data/tv'
 
 const Goldstar = ({tvModelName} : TvModel) => {
   return (
-    <div className='p-1 px-2 border border-gray-300  bg-gray-200 brand-size rounded-lg font-medium'>{tvModelName}</div>
+    <div className='p-1 px-2 border text-black border-gray-300  bg-gray-200 brand-size rounded-lg font-medium'>{tvModelName}</div>
   )
 }
 
